@@ -73,11 +73,11 @@ But with PHP-FPM the performance is more stable espacially if you use Nginx as w
 
 **NOTE**: With PHP-FPM I've tuned around running 6 PHP-FPM child processes. By default PHP-FPM comes 2 child processes.
 
-The fastest of all is Golang. It is very stable if you have many concurrent requests, which shows that this language is optimized for parallelization. It is more than double faster than PHP. And deployment is easy, becouse you need nothing else than your compiled application.
+The fastest of all is Golang. It is very stable if you have many concurrent requests, which shows that this language is optimized for parallelization. It is more than double faster than PHP. And deployment is easy, because you need nothing else than your compiled application.
 
 Even NodeJS is much faster than PHP and can handle concurrent request better. But at last it is one third slower than Golang. But the advantage of NodeJS is when you need to render HTML output, because you can reuse the templates of your client frontend if it nessescary.
 
-Python ... I can't believe it. In my setup it is so slow with just 10 concurrent request that you cannot see it in the graph. That's why I squipped the other benchmarks. Maybe it's becuase of the VirtualBox shared folders. Or it is even the worst setup. So I'm not a Python developer, maybe there is a better solution.
+Python ... I can't believe it. In my setup it is so slow with just 10 concurrent request that you cannot see it in the graph. That's why I skipped the other benchmarks. Maybe it's because of the VirtualBox shared folders. Or it is even the worst setup. So I'm not a Python developer, maybe there is a better solution.
 Feel free to fork the repository and commit a better Python setup.
   
 The Desktop chart:
