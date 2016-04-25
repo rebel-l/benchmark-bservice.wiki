@@ -59,8 +59,83 @@ E.g. the command for the PhpService can be:
 
 ## Usage of Special VMs
 
+Some setups are not in my chef repository. These machines need some post install or starting scripts for serving the REST service. How to use them is described for every machine below.
+
+
+### PhpApacheService VM
+
+Connect via ssh to the machine and switch the directory to:
+
+	 cd /vagrant/src/php/
+
+Execute the install script for Apache etc.
+
+	sudo ./apache-setup.sh
+	
+Now it is ready.
+
+
+### PhpApacheFPMService VM
+
+Connect via ssh to the machine and switch the directory to:
+
+	 cd /vagrant/src/php/
+
+Execute the install script for Apache etc.
+
+	sudo ./apache-fpm-setup.sh
+	
+Now it is ready.
+
+
 ### PHP Only VM
+
+There is no machine configured for PHP only in my _Vagrantfile_. For this benchmark I reuse the _PhpApacheService_ machine and stop Apache.
+
+	sudo service apache2 stop
+	
+Then switch to the directory of the php script.
+
+	cd /vagrant/src/php/
+	
+Now start the PHP development server.
+
+	sudo php -S 192.168.34.5:80
+	
+Now it is ready.
+
 
 ### Go Service VM
 
+If you are running this machine the first time, you need to compile the application. First switch to directory where the code is.
+
+	cd /vagrant/src/gs/
+	
+Then build the application.
+
+	go build main.go
+	
+And now start it.
+
+	./main
+	
+Now it is ready.	
+**NOTE**: The application is running on port 8080, so you have to run the benchmark with:
+	
+	ab -n 1000 -c 10 http://192.168.34.4:8080/
+	
+
 ### NodeJS Service VM
+
+The NodeJS application must just be started. So first switch to the directory.
+
+	cd /vagrant/src/nodejs/
+	
+Then start the application.
+
+	node main.js
+	
+Now it is ready.	
+**NOTE**: The application is running on port 8080, so you have to run the benchmark with:
+	
+	ab -n 1000 -c 10 http://192.168.34.7:8080/
