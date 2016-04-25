@@ -61,7 +61,7 @@ In the following table the different setups of VMs are listed:
 | 	PHP only		|	PHP V5.6.20 with built in Webserver					|
 |	Golang			|	Golang V1.5.3 with built in Webserver				|
 |	NodeJS			|	NodeJS V4.4.3 with built in Webserver				|
-|	Python/Apache	|	Python Vx.x.x running on Apache 2.4.20 as CGI		|
+|	Python/Apache	|	Python V3.4.3 running on Apache 2.4.20 as CGI		|
 
 
 ## Results
