@@ -139,3 +139,16 @@ Now it is ready.
 **NOTE**: The application is running on port 8080, so you have to run the benchmark with:
 	
 	ab -n 1000 -c 10 http://192.168.34.7:8080/
+
+
+### PythonApacheService
+
+Connect via ssh to the machine and switch the directory to:
+
+	 cd /vagrant/src/python/
+
+Execute the install script for Apache etc.
+
+	sudo ./apache-setup.sh
+	
+Now it is ready.
