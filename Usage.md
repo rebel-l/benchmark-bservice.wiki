@@ -50,11 +50,11 @@ To execute the benchmarks you need the _BenchmarkExecutor_ machine running.
 
 Now connect via ssh with this machine. The command to execute the benchmark looks like the following:
 
-	ab -n [number of requests] -c [number of concurrent requests] http://[ip]/
+	ab -l -n [number of requests] -c [number of concurrent requests] http://[ip]/
 	
 E.g. the command for the PhpService can be:
 
-	ab -n 1000 -c 10 http://192.168.34.3/
+	ab -l -n 1000 -c 10 http://192.168.34.3/
 
 
 ## Usage of Special VMs
@@ -122,7 +122,7 @@ And now start it.
 Now it is ready.	
 **NOTE**: The application is running on port 8080, so you have to run the benchmark with:
 	
-	ab -n 1000 -c 10 http://192.168.34.4:8080/
+	ab -l -n 1000 -c 10 http://192.168.34.4:8080/
 	
 
 ### NodeJS Service VM
@@ -138,7 +138,7 @@ Then start the application.
 Now it is ready.	
 **NOTE**: The application is running on port 8080, so you have to run the benchmark with:
 	
-	ab -n 1000 -c 10 http://192.168.34.7:8080/
+	ab -l -n 1000 -c 10 http://192.168.34.7:8080/
 
 
 ### PythonApacheService
