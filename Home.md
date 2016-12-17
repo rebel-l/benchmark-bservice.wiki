@@ -32,7 +32,7 @@ The request http://[ip]/?name=Rebel-L should return the following result:
 	}
 
 
-## Details of Tested Setups
+## Benchmark Environment
 
 As the service VM I used always the same basic setup:
 
@@ -100,6 +100,13 @@ Here the diffrence is much better to see.
 [[/results/v1.1.0/all-requests-line.png|PHP, Golang & NodeJS request comparision]]
 
 If you are interested in the numbers, you can have a look in the [OpenOffice document](https://github.com/rebel-l/benchmark-bservice/wiki/results/v1.1.0/benchmark.ods).
+
+
+## Other Benchmarks
+
+I have started to do some more benchmarks. Here is the list:
+
+* [JSON Operations Benchmark](/JSONBenchmark.md)
 
 
 ## Old Benchmarks
