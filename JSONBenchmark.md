@@ -51,9 +51,10 @@ In every language I used the definition in its pendant. That means:
 **Note**: Python I have left out because I'm not much skilled in Python and I'm not not planning building any application 
 in Python at the moment.
 
-If you are interested in the code, you'll find it at _/tree/develop/src/[LANGUAGE]/json-encode_, e.g. 
-[/tree/develop/src/nodejs/json-encode](/../tree/develop/src/nodejs/json-encode). I've written a command line and a server version.
-These two versions make sense to test for PHP, because PHP has two different runtime environments for each.
+If you are interested in the code, you'll find it at _/rebel-l/benchmark-bservice/tree/develop/src/[LANGUAGE]/json-encode_, e.g. 
+[/rebel-l/benchmark-bservice/tree/develop/src/nodejs/json-encode](/rebel-l/benchmark-bservice/tree/develop/src/nodejs/json-encode). 
+I've written a command line and a server version. These two versions make sense to test for PHP, because PHP has two different 
+runtime environments for each.
 
 
 # Benchmark Environment
@@ -132,13 +133,13 @@ not able to explain it, but this is the result I can believe more than the other
 For NodeJS I made the same results as for the single core. Than I checked the running processes with _htop_ during the benchmark.
 I could'nt believe it, but NodeJS uses just one core. 
 
-[[/results/v1.1.0/json-encode/nodejs-process.png|NodeJS uses one core by nature]]
+[[/results/v1.1.0/json-encode/nodejs-process.jpg|NodeJS uses one core by nature]]
 
 I just verified that Golang and PHP FPM are using both cores. Searching in the web for this behaviour I found out that 
 NodeJS is running in a single thread only. But there is a [solution](https://serversforhackers.com/using-nginx-as-a-load-balancer) 
 from _@fideloper_ using NGINX as a loadbalancer between several NodeJS processes running on different ports. 
 
-[[/results/v1.1.0/json-encode/nodejs-multi-process.png|Nginx loadbalancing between NodeJS processes]]
+[[/results/v1.1.0/json-encode/nodejs-multi-process.jpg|Nginx loadbalancing between NodeJS processes]]
 
 With that solution I was able to nearly double the performance.
 
