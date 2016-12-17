@@ -115,10 +115,10 @@ As you see for the 250 concurrent requests PHP explodes in performance. That cir
 tested that several times, but everytime I get the same result. Maybe it has something to do with the warmed up PHP FPM processes
 but I'm not sure.
 
-Surprise is that Golang shows again its power, as it has proofed in the [simple service benchmark](/wiki) I've done before.
+Surprise is that Golang shows again its power, as it has proofed in the [simple service benchmark][wiki] I've done before.
 It seems that Golang is very good in managing it's resources on many parallel requests.
 
-But what about NodeJS? I didn't beleive these numbers, as NodeJS is weak compared to the results in the [simple service benchmark](/wiki).
+But what about NodeJS? I didn't beleive these numbers, as NodeJS is weak compared to the results in the [simple service benchmark][wiki].
 I've investigated that a bit deeper and made another benchmark with 2 cores (see next chapter). 
 
 [[/results/v1.1.0/json-encode/web-json-single.png|PHP, Golang & NodeJS request comparision]]
@@ -151,3 +151,5 @@ to know them and more important is how to avoid the disadvantages. I think Golan
 backend microservice. And my most important learning this time was that NodeJS is running in a single thread only and you
 have to manage the multi processing by yourself. By the way with PHP it's the same, but you never encounter that as it is
 common to work with Apache or Nginx in front which does this management automatically.
+
+[wiki]: /rebel-l/benchmark-bservice/wiki/
