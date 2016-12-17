@@ -106,7 +106,7 @@ If you are interested in the numbers, you can have a look in the [OpenOffice doc
 
 I have started to do some more benchmarks. Here is the list:
 
-* [JSON Operations Benchmark](/JSONBenchmark)
+* [JSON Operations Benchmark](/wiki/JSONBenchmark)
 
 
 ## Old Benchmarks
