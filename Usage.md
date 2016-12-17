@@ -34,7 +34,7 @@ Now you can start the machines with vagrant. A complete list of machine name you
 
 |	Name				|	Setup			|
 |-----------------------|-------------------|
-|	PhpService			|	PHP-FPM/Nginx	|
+|	PhpNginxService		|	PHP-FPM/Nginx	|
 |	PhpApacheService	|	PHP/Apache		|
 |	PhpApacheFPMService	|	PHP-FPM/Apache	|
 |	GoService			|	Golang			|
